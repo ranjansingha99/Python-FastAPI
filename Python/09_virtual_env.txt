@@ -1,0 +1,30 @@
+MODULE 6: Let's Set Up the Environment!
+
+Before we can build FastAPI applications, we need to know how to install packages.
+In Python, it's best practice to create a "Virtual Environment". Think of it as a 
+sandbox isolated from the rest of your computer, so project dependencies don't conflict.
+
+--- Instructions for Windows ---
+
+STEP 1: Open a Terminal in this folder (c:\Users\Ranjan Singha\Desktop\Backend\Python)
+You can open VS Code, click "Terminal" at the top -> "New Terminal".
+
+STEP 2: Create a Virtual Environment
+Type this command and press Enter:
+python -m venv .venv
+
+(This creates a folder called `.venv` which holds an isolated Python installation).
+
+STEP 3: Activate the Virtual Environment
+Type this command and press Enter:
+.venv\Scripts\activate
+
+(You should see `(.venv)` prefix appear in your terminal prompt window. This means it worked!)
+
+STEP 4: Install your AI and Web Packages!
+Now we can install packages using `pip`. Let's install FastAPI, Uvicorn (the web server), and Pydantic.
+Type this and press Enter:
+pip install fastapi uvicorn pydantic
+
+Congratulations! Your environment is perfectly set up. 
+Now proceed to the final file: `10_first_api.py` to see the magic.
